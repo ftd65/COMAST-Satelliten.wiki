@@ -9,4 +9,4 @@ Welcome to the COMAST-Satelliten wiki!
 * Ukw-Funk
 * Wettersatelliten abhören
 * ISS und andere vor der Mondscheibe
-* Three Line Elements
+* Two Line Elements
