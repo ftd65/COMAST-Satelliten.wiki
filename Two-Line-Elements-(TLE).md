@@ -1,3 +1,5 @@
+Im folgenden werden einige Informationen zu den TLEs gegeben.
+
 * Zentrale Web-Seite zu TLEs: http://celestrak.com/
    * Dokument, welches die theoretischen Grundlagen beschreibt: http://celestrak.com/publications/AIAA/2006-6753/AIAA-2006-6753.pdf
    * SGP Simplified General Perturbations: https://en.wikipedia.org/wiki/Simplified_perturbations_models
