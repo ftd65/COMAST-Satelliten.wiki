@@ -1,1 +1,1 @@
-Oliver Montenbruck: Satellite Orbits (frank)
+Oliver Montenbruck: Satellite Orbits, Springer (frank)
