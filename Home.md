@@ -2,6 +2,7 @@ Welcome to the COMAST-Satelliten wiki!
 
 * Einführung
 * Strichspuraufnahmen
+** http://www.spektrum.de/ratgeber/kuenstliche-satelliten-beobachten/1285482
 * Geostationäre Satelliten
 * Tracking von Satelliten mit parallaktisch montierten Fernrohren
 * Bahnmechanik von Satelliten
