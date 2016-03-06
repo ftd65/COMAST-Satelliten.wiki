@@ -5,6 +5,7 @@ Welcome to the COMAST-Satelliten wiki!
 * Geostationäre Satelliten
 * Tracking von Satelliten mit parallaktisch montierten Fernrohren
 * Bahnmechanik von Satelliten
+* Bahnbestimmung aus Beobachtungen (frank) 
 * Luftwiderstand in der oberen Atmosphäre (Moritz Heger?)
 * Ukw-Funk
 * Wettersatelliten abhören
