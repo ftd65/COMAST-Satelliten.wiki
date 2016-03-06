@@ -6,7 +6,7 @@ Welcome to the COMAST-Satelliten wiki!
 * Tracking von Satelliten mit parallaktisch montierten Fernrohren
 * Bahnmechanik von Satelliten (Helmut)
 * Bahnbestimmung aus Beobachtungen (frank) 
-* Two Line Elements
+* Satellitenbahnelemente (Two Line Elements)
 * Luftwiderstand in der oberen Atmosphäre (Moritz Heger?)
 * Ukw-Funk
 * Wettersatelliten abhören
