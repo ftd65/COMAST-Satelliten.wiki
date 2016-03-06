@@ -11,3 +11,5 @@ Welcome to the COMAST-Satelliten wiki!
 * Wettersatelliten abhören
 * ISS und andere vor der Mondscheibe
 * Two Line Elements
+
+**Redaktionschluss: 2017-02-01**
