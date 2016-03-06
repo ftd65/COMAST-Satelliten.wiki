@@ -4,7 +4,7 @@ Welcome to the COMAST-Satelliten wiki!
 * Strichspuraufnahmen
 * Geostationäre Satelliten
 * Tracking von Satelliten mit parallaktisch montierten Fernrohren
-* Bahnmechanik von Satelliten
+* Bahnmechanik von Satelliten (Helmut)
 * Bahnbestimmung aus Beobachtungen (frank) 
 * Luftwiderstand in der oberen Atmosphäre (Moritz Heger?)
 * Ukw-Funk
