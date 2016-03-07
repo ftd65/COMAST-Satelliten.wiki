@@ -1,6 +1,8 @@
 Welcome to the COMAST-Satelliten wiki!
 
 * Einführung
+* Geschichte der Satelliten
+* Satellitentypen
 * Strichspuraufnahmen
 * Geostationäre Satelliten
 * Tracking von Satelliten mit parallaktisch montierten Fernrohren
