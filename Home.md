@@ -13,5 +13,4 @@ Welcome to the COMAST-Satelliten wiki!
 * Ukw-Funk
 * Wettersatelliten abhören
 * ISS und andere vor der Mondscheibe
-
 **Redaktionschluss: 2017-02-01**
