@@ -14,3 +14,6 @@
 
 **Satelliten Beobachtung**
 * Richard Schmude, Jr. Artificial Satellites and How to Observe Them, Springer, 2012 (Klaus)
+
+**Links**
+* Umfangreiche Informationen zum Thema "Satelliten" http://www.satellitenwelt.de/reload.htm?links.htm
