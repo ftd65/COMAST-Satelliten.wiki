@@ -9,7 +9,6 @@ Welcome to the COMAST-Satelliten wiki!
 * Bahnmechanik von Satelliten (Helmut)
 * Bahnbestimmung aus Beobachtungen (frank) 
 * Satellitenbahnelemente (Two Line Elements) (Klaus)
-** http://celestrak.com/
 * Luftwiderstand in der oberen Atmosphäre (Moritz Heger?)
 * Ukw-Funk
 * Wettersatelliten abhören
