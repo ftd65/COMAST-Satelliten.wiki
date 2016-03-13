@@ -2,7 +2,15 @@
 
 Oliver Montenbruck: Satellite Orbits, Springer, 2005 (frank)
 
-**Bahnbestimmung**
+**Bahnbestimmung und Bahnberechnung**
 
 Dan Boulet: Methods of Orbit Determination for the Microcomputer, Willmann-Bell, 1991 (frank)
 Pedro Ramon Escobal: Methods of Orbit Determination, Krieger Publishing Company, 1976 (frank) 
+Roger R. Bate, Donald D. Mueller, Jerry E. White, Fundamentals of Astrodynamics, Dover Publications, 1971 (Klaus)
+Manfred Maday, Grundlagen und Software für die Bahnberechnung von Satelliten, beam-Verlag, 1995 (Klaus)
+Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals snd Perturbation Methods, Princeton University Press, 1996 (Klaus)
+Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (Klaus)
+Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (Klaus)
+
+**Satelliten Beobachtung**
+Richard Schmude, Jr. Artificial Satellites and How to Observe Them, Springer, 2012 (Klaus)
