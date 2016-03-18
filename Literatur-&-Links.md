@@ -8,7 +8,7 @@
 * Pedro Ramon Escobal: Methods of Orbit Determination, Krieger Publishing Company, 1976 (frank)
 * Roger R. Bate, Donald D. Mueller, Jerry E. White, Fundamentals of Astrodynamics, Dover Publications, 1971 (Klaus, frank)
 * Manfred Maday, Grundlagen und Software für die Bahnberechnung von Satelliten, beam-Verlag, 1995, das Buch wendet sich an Funkamateure (Klaus)
-* Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals snd Perturbation Methods, Princeton University Press, 1996 (Klaus)
+* Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals and Perturbation Methods, Princeton University Press, 1996 (Klaus)
 * Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (Klaus)
 * Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (Klaus)
 
