@@ -11,6 +11,7 @@
 * Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals and Perturbation Methods, Princeton University Press, 1996 (Klaus)
 * Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (Klaus)
 * Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (Klaus)
+* David A. Vallado, Fundamentals of Astrodynamics and Applications 3rd Edition, Springer, 2007 (Klaus)
 
 **Satelliten Beobachtung**
 * Richard Schmude, Jr. Artificial Satellites and How to Observe Them, Springer, 2012 (Klaus)
