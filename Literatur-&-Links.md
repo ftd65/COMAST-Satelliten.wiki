@@ -1,6 +1,7 @@
 **Allgemein**
 
 * Oliver Montenbruck: Satellite Orbits, Springer, 2005 (frank)
+* Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (Klaus)
 
 **Bahnbestimmung und Bahnberechnung**
 
@@ -9,7 +10,6 @@
 * Roger R. Bate, Donald D. Mueller, Jerry E. White, Fundamentals of Astrodynamics, Dover Publications, 1971 (Klaus, frank)
 * Manfred Maday, Grundlagen und Software für die Bahnberechnung von Satelliten, beam-Verlag, 1995, das Buch wendet sich an Funkamateure (Klaus)
 * Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals and Perturbation Methods, Princeton University Press, 1996 (Klaus)
-* Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (Klaus)
 * Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (Klaus)
 * David A. Vallado, Fundamentals of Astrodynamics and Applications 3rd Edition, Springer, 2007 (Klaus)
 
@@ -18,5 +18,6 @@
 
 **Links**
 * Umfangreiche Informationen zum Thema "Satelliten" http://www.satellitenwelt.de/reload.htm?links.htm
+* Visuelle Satellitenbeobachtung http://www.satobs.org/ 
 * Jonathan's Space Report, man kann diesen Report abonnieren. Er erscheint ungefähr 2 mal pro Monat und enthält Informationen über alle Satellitenstarts, die in den zurückliegenden 2 Monaten stattgefunden haben. http://www.planet4589.org/space/jsr/jsr.html.
 * Ausgewählte Artikel aus der Zeitschrift "Satellite Times" zu theoretischen Grundlagen http://celestrak.com/columns/
