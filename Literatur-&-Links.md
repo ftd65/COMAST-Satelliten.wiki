@@ -3,7 +3,7 @@
 * Oliver Montenbruck: Satellite Orbits, Springer, 2005 (frank)
 * Ulrich Walter, Astronautics, Wiley-VHC Verlag, (2005) (klaus)
 
-**Bahnbestimmung und Bahnberechnung**
+**Bahnbestimmung und Bahnberechnung sowie technische und theoretische Grundlagen**
 
 * Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals and Perturbation Methods, Princeton University Press, 1996 (klaus)
 * Dan Boulet, Methods of Orbit Determination for the Microcomputer, Willmann-Bell, 1991 (frank)
