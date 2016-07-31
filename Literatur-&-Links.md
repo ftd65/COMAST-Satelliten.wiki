@@ -5,14 +5,16 @@
 
 **Bahnbestimmung und Bahnberechnung sowie technische und theoretische Grundlagen**
 
+* Roger R. Bate, Donald D. Mueller, Jerry E. White, Fundamentals of Astrodynamics, Dover Publications, 1971 (klaus, frank)
 * Victor R. Bond, Mark C. Allan, Modern Astrodynamics, Fundamentals and Perturbation Methods, Princeton University Press, 1996 (klaus)
 * Dan Boulet, Methods of Orbit Determination for the Microcomputer, Willmann-Bell, 1991 (frank)
 * Howard Curtis, Orbital Mechanics for Engineering Students, 3rd Edition, Butterworth-Heinemann 2013 (klaus)
 * Pedro Ramon Escobal: Methods of Orbit Determination, Krieger Publishing Company, 1976 (frank)
-* Roger R. Bate, Donald D. Mueller, Jerry E. White, Fundamentals of Astrodynamics, Dover Publications, 1971 (klaus, frank)
+* Wilfried Ley, Klaus Wittmann, Willi Hallmann, Handbuch der Raumfahrttechnik, 4.Auflage, Hanser 2011 (klaus)
 * Manfred Maday, Grundlagen und Software für die Bahnberechnung von Satelliten, beam-Verlag, 1995, das Buch wendet sich an Funkamateure (Klaus)
 * Ernst Messerschmid, Stefanos Fasoulas, Raumfahrtsysteme: Eine Einführung mit Übungen und Lösungen, 5. Auflage, Springer 2016 (klaus)
 * Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (klaus)
+* William T. Thomson, Introduction to Space Dynamics, Dover 1986 (klaus)
 * David A. Vallado, Fundamentals of Astrodynamics and Applications 3rd Edition, Springer, 2007 (klaus)
 
 **Satelliten Beobachtung**
