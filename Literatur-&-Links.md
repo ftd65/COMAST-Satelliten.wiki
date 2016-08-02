@@ -25,3 +25,4 @@
 * Umfangreiche Informationen zum "Visuelle Satellitenbeobachtung" http://www.satobs.org/ 
 * Jonathan's Space Report, man kann diesen Report abonnieren. Er erscheint ungefähr 2 mal pro Monat und enthält Informationen über alle Satellitenstarts, die in den zurückliegenden 2 Monaten stattgefunden haben. http://www.planet4589.org/space/jsr/jsr.html.
 * Ausgewählte Artikel aus der Zeitschrift "Satellite Times" zu theoretischen Grundlagen http://celestrak.com/columns/
+* Informationen und Ressourcen zum "Space Engineering" https://smallsats.org/ 
