@@ -13,6 +13,7 @@
 * Wilfried Ley, Klaus Wittmann, Willi Hallmann, Handbuch der Raumfahrttechnik, 4.Auflage, Hanser 2011 (klaus)
 * Manfred Maday, Grundlagen und Software für die Bahnberechnung von Satelliten, beam-Verlag, 1995, das Buch wendet sich an Funkamateure (Klaus)
 * Ernst Messerschmid, Stefanos Fasoulas, Raumfahrtsysteme: Eine Einführung mit Übungen und Lösungen, 5. Auflage, Springer 2016 (klaus)
+* Victor G. Szebehely, Hans Mark, Adventures in Celestial Mechanics, Second Edition, John Wiley & Sons, 1998 (klaus)
 * Arjun Tan, Theory of Orbital Motion, World Scientific, 2008 (klaus)
 * William T. Thomson, Introduction to Space Dynamics, Dover 1986 (klaus)
 * David A. Vallado, Fundamentals of Astrodynamics and Applications 3rd Edition, Springer, 2007 (klaus)
